@@ -1,6 +1,6 @@
 # Proyecto Lab 2 - Programacion 3
 
-Hola, aca dejo el readme para el laboratorio de Estructuras de datos y algoritmos de ordenamiento de mecatronica. Lo estuve probando en visual studio code y corre bien. Basicamente el programa esta dividido en dos clases principales para cumplir con lo de programacion orientada a objetos que pide la guia y se ejecuta todo desde un menu iterativo para que la consola no se cierre de una.
+Hola, aca dejo el readme para el laboratorio de Estructuras de datos y algoritmos de ordenamiento de mecatronica. Lo estuve probando en visual studio code y funciona bien. Basicamente el programa esta dividido en dos clases principales para cumplir con lo de programacion orientada a objetos que pide la guia y se ejecuta todo desde un menu iterativo para que la consola no se cierre de una.
 
 ## Explicacion del codigo
 
